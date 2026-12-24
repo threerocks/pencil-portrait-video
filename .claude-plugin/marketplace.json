@@ -1,0 +1,13 @@
+{
+  "name": "pencil-portrait-video",
+  "description": "照片 → 铅笔画教程视频",
+  "owner": { "name": "LeiLiu" },
+  "plugins": [
+    {
+      "name": "pencil-portrait-video",
+      "description": "把一张人像照片做成铅笔画教程竖屏视频",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}

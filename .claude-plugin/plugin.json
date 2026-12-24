@@ -1,0 +1,12 @@
+{
+  "name": "pencil-portrait-video",
+  "displayName": "Pencil Portrait Video",
+  "version": "1.0.0",
+  "description": "把一张人像照片做成铅笔画教程竖屏视频：红笔标照片，铅笔起形、排线、精修，全程一只手一支笔。",
+  "license": "MIT",
+  "keywords": ["claude-code-skill", "codex-skill", "pencil-drawing", "portrait", "video", "opencv", "mediapipe", "chinese"],
+  "skills": "./skills",
+  "homepage": "https://github.com/threerocks/pencil-portrait-video",
+  "repository": "https://github.com/threerocks/pencil-portrait-video",
+  "author": { "name": "LeiLiu" }
+}
